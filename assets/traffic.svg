@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 174 112">
+  <defs>
+    <pattern id="streets" width="36" height="46" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
+      <path fill="#e3f6f6" d="M0 0h36v46H0z"/><path fill="none" stroke="white" stroke-width="3" d="M0 0h36v46H0zM12 0v46M0 14h36M0 30h36"/>
+    </pattern>
+  </defs>
+  <path fill="url(#streets)" d="M0 0h174v112H0z"/>
+  <path d="M40-10Q88 20 89 56T155 120" stroke="#a6dfe8" stroke-width="13" fill="none"/>
+  <g fill="none" stroke="#5cbfc1" stroke-width="1.4"><path d="M-4 40 55 71 91 53 127 73 182 42M55 71 85 14 124 35 148-8M88 120 127 73 152 87M-1 10 40 32 85 14 110-5M18 117 55 71 40 32"/></g>
+  <path d="M-3 98 55 71 74 35 107 52 124 35 177 8" stroke="#078b9f" stroke-width="3" fill="none"/>
+  <g stroke="white" stroke-width="1.6" fill="#078395"><circle cx="55" cy="71" r="5"/><circle cx="74" cy="35" r="5"/><circle cx="107" cy="52" r="5"/><circle cx="124" cy="35" r="5"/><circle cx="127" cy="73" r="4"/><circle cx="40" cy="32" r="4"/></g>
+  <circle cx="55" cy="71" r="13" fill="#12c4cc" fill-opacity=".2" stroke="#0aa"/>
+</svg>

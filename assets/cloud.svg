@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 174 112">
+  <defs>
+    <pattern id="grid" width="32" height="16" patternUnits="userSpaceOnUse"><path d="m0 0 32 16M32 0 0 16" stroke="#d0e4f8" stroke-width=".7"/></pattern>
+    <g id="cube" stroke="white"><path fill="#89bffc" d="m0 0 18 9-18 9-18-9Z"/><path fill="#509cf5" d="m-18 9 18 9v20l-18-9Z"/><path fill="#376ace" d="m18 9-18 9v20l18-9Z"/></g>
+  </defs>
+  <path fill="#edf6ff" d="M0 0h174v112H0z"/><path fill="url(#grid)" d="M0 0h174v112H0z"/>
+  <path d="M39 56 87 32 135 56 87 80Z M39 56h96M87 32v48" fill="none" stroke="#327dce" stroke-dasharray="3 2" stroke-width="1.5"/>
+  <use href="#cube" x="87" y="9"/><use href="#cube" x="39" y="33"/><use href="#cube" x="135" y="33"/><use href="#cube" x="87" y="61"/>
+</svg>
